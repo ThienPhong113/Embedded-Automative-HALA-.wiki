@@ -1,1 +1,1 @@
-Welcome to the Embedded-Automative-HALA- wiki!
+Nội dung các buổi học
