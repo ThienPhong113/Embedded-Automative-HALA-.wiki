@@ -3,4 +3,5 @@ Nội dung các buổi học:
 - [ 1. KeilC](./setupKeilC)
 - [ 2. GPIO](./GPIO)
 - [ 3. Interrupt, Timer](./Interrupt‐timer)
+- [ 4. Common Communication (Wire Communication)](./Common-Communication)
 
