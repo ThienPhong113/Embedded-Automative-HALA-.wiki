@@ -8,3 +8,6 @@ Nội dung các buổi học:
 - [ 6. I2C](./I2C)
 - [ 7. UART](./UART)
 - [ 8. Interrupts](./Interrupts)
+- [ 9. ADC](./ADC)
+- [10. DMA](./DMA)
+
