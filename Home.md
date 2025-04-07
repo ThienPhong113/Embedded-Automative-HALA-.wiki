@@ -10,4 +10,5 @@ Nội dung các buổi học:
 - [ 8. Interrupts](./Interrupts)
 - [ 9. ADC](./ADC)
 - [10. DMA](./DMA)
+- [11. Flash/ Bootloader](./Flash_Bootloader)
 
